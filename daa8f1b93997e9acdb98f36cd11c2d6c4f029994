@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0499d05_7e1e245a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-18T19:58:52Z",
+      "side": 1,
+      "message": "last device that woudlnt\u0027 connect to pure WPA3",
+      "revId": "daa8f1b93997e9acdb98f36cd11c2d6c4f029994",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
