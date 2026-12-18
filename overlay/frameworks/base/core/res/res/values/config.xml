@@ -172,6 +172,15 @@
     <!-- Screen brightness when dozing. -->
     <integer name="config_screenBrightnessDoze">13</integer>
 
+    <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx.
+         The first entry is the default. -->
+    <integer-array name="config_availableColorModes">
+        <!-- Saturated (unmanaged, panel native gamut) -->
+        <item>2</item>
+        <!-- Natural (managed, sRGB) -->
+        <item>0</item>
+    </integer-array>
+
     <!-- Whether the display blanks itself when going from a doze to a non-doze state -->
     <bool name="config_displayBlanksAfterDoze">true</bool>
 
